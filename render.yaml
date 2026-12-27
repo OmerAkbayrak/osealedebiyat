@@ -1,0 +1,8 @@
+static_sites:
+  - name: sozcuk-avi-edebiyat-oyunlari
+    buildCommand: npm install && npm run build
+    publishPath: ./dist
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html

@@ -1,0 +1,6 @@
+{
+  "name": "Sözcük Avı — Edebiyat Oyunları",
+  "description": "Özdemir Sabancı Emirgan Anadolu Lisesi Dilimizin Zenginlikleri kartlarıyla Hafıza, Tabu ve Casusluk oyunları.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
